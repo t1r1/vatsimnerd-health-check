@@ -1,0 +1,9 @@
+[Unit]
+Description=Website monitor health check
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/website-monitor
+EnvironmentFile=/etc/website-monitor/monitor.env
+ExecStart=/usr/bin/npm run check --prefix /opt/website-monitor
