@@ -1,0 +1,12 @@
+{
+  "name": "website-monitor-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone website health monitor with Telegram alerts",
+  "scripts": {
+    "check": "node src/website-healthcheck.js"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
